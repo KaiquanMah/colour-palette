@@ -8,10 +8,11 @@
       Vite plugin (see vite.config.ts). The placeholder below is replaced with
       the strict production policy, or a dev-only relaxation while serving.
 
-      `connect-src 'self'` is deliberate: it makes "no third-party requests"
-      (NFR-4.2) a browser-enforced guarantee rather than a promise.
+      NFR-4.2 (as amended by D-14 / ADR-0014): no third-party request is
+      possible before consent; after consent, only the analytics endpoints
+      are — the loader is consent-gated in the app itself (ADR-0014).
     -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
@@ -29,7 +30,7 @@
     <meta property="og:title" content="Colour Palette — blend two colours into N steps" />
     <meta
       property="og:description"
-      content="A fast, private, ad-free colour blending tool. No accounts, no tracking, no cookies."
+      content="A fast, private, ad-free colour blending tool. No accounts; optional analytics, only with your consent."
     />
     <meta property="og:image" content="https://kaiquanmah.github.io/colour-palette/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -57,8 +58,8 @@
     </script>
 
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <script type="module" crossorigin src="/colour-palette/assets/index-P62t1BJO.js"></script>
-    <link rel="stylesheet" crossorigin href="/colour-palette/assets/index-Dif7zK-o.css">
+    <script type="module" crossorigin src="/colour-palette/assets/index-DT1cM-i6.js"></script>
+    <link rel="stylesheet" crossorigin href="/colour-palette/assets/index-DAtrgkIJ.css">
   </head>
   <body>
     <div id="root"></div>
