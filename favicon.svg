@@ -1,0 +1,14 @@
+<!--
+  The favicon: the ramp itself. Five vertical bars in the default palette's
+  five sRGB steps (#ceadbe -> #6ead7a), rounded to the swatch radius. Drawn
+  as plain SVG rather than an image file so it stays crisp at every size and
+  ships as text.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#16191d" />
+  <rect x="4" y="8" width="4.8" height="16" rx="1.6" fill="#ceadbe" />
+  <rect x="9.8" y="8" width="4.8" height="16" rx="1.6" fill="#b6adad" />
+  <rect x="15.6" y="8" width="4.8" height="16" rx="1.6" fill="#9ead9c" />
+  <rect x="21.4" y="8" width="4.8" height="16" rx="1.6" fill="#86ad8b" />
+  <rect x="26.2" y="8" width="4.8" height="16" rx="1.6" fill="#6ead7a" />
+</svg>

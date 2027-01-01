@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      Content-Security-Policy is injected at build time by the `csp-placeholder`
+      Vite plugin (see vite.config.ts). The placeholder below is replaced with
+      the strict production policy, or a dev-only relaxation while serving.
+
+      `connect-src 'self'` is deliberate: it makes "no third-party requests"
+      (NFR-4.2) a browser-enforced guarantee rather than a promise.
+    -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)" />
+
+    <title>Colour Palette — blend two colours into N steps</title>
+    <meta
+      name="description"
+      content="A fast, private, ad-free colour blending tool. Pick 2 colours, choose the number of steps, then copy any swatch's hex or export the palette to CSS, SCSS, Tailwind, JSON, SVG or plain text."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kaiquanmah.github.io/colour-palette/" />
+    <link rel="canonical" href="https://kaiquanmah.github.io/colour-palette/" />
+    <meta property="og:title" content="Colour Palette — blend two colours into N steps" />
+    <meta
+      property="og:description"
+      content="A fast, private, ad-free colour blending tool. No accounts, no tracking, no cookies."
+    />
+    <meta property="og:image" content="https://kaiquanmah.github.io/colour-palette/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Colour Palette brand: five default palette swatches from #ceadbe to #6ead7a"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://kaiquanmah.github.io/colour-palette/og-image.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Colour Palette",
+        "url": "https://kaiquanmah.github.io/colour-palette/",
+        "description": "A fast, private, ad-free colour blending tool. Pick two colours, choose the number of steps, then copy any swatch's hex or export the palette to CSS, SCSS, Tailwind, JSON, SVG or plain text.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any (web browser)",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Kaiquan Mah" }
+      }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script type="module" crossorigin src="/colour-palette/assets/index-BJHknTST.js"></script>
+    <link rel="stylesheet" crossorigin href="/colour-palette/assets/index-Nta3mj--.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
